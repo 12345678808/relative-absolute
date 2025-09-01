@@ -1,0 +1,60 @@
+.all{
+    position: relative;
+    width: 500px;
+    height: 500px;
+    border:2px solid blue;
+}
+.I{
+    position: absolute;
+    top:50%;
+    bottom:50%;
+    left:40%;
+    right:30%;
+    font-size:20px;
+    font-style: italic;
+}
+.A{
+    position:absolute;
+    width: 70px;
+    height:70px;
+    border:2px solid red;
+}
+.a{
+    top:0;
+    left:0;
+}
+.b{
+    top:0;
+    right:0;
+}
+.c{
+    bottom:0;
+    left:0;
+}
+.d{
+    bottom:0;
+    right:0;
+}
+.B{
+    position:absolute;
+    width: 70px;
+    height:70px;
+    border:2px solid green;
+    border-radius: 50%;
+}
+.e{
+    top:85.5%;
+    left:40%;
+}
+.f{
+    top:0;
+    right:40%;
+}
+.g{
+    bottom:50%;
+    left:0;
+}
+.h{
+    bottom:50%;
+    right:0;
+}
